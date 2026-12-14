@@ -651,7 +651,7 @@ unsigned long int decodePpm(unsigned char *buf, unsigned long int bufSize, unsig
     *image = malloc(imageDataSize);
 
     // Copy pixel data
-    memcpy((void *) *image, (void *) buf + pos, imageDataSize);
+    memcpy((void *) *image, buf + pos, imageDataSize);
 
     ppmSize = (*width) * (*height);
 
